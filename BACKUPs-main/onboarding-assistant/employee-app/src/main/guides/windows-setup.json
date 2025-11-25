@@ -1,0 +1,102 @@
+{
+  "title": "Windows 10/11 Setup Guide",
+  "description": "Complete guide for setting up your Windows workstation",
+  "steps": [
+    {
+      "title": "Initial Setup",
+      "description": "Configure your Windows computer for the first time",
+      "subSteps": [
+        {
+          "title": "Create Local Admin Account",
+          "description": "Set up a local administrator account for system configuration",
+          "basicSteps": [
+            "Click Start → Settings → Accounts → Family & other users",
+            "Click 'Add someone else to this PC'",
+            "Click 'I don't have this person's sign-in information'",
+            "Click 'Add a user without a Microsoft account'",
+            "Enter username 'LocalAdmin' and a strong password",
+            "Click Next, then change account type to Administrator"
+          ],
+          "detailedGuide": "A local admin account gives you full control over system settings without requiring a Microsoft account. This is useful for troubleshooting and configuration.",
+          "warning": "Keep the password secure and don't share it with anyone!"
+        },
+        {
+          "title": "Install Windows Updates",
+          "description": "Ensure your system has the latest security patches",
+          "basicSteps": [
+            "Open Settings (Win + I)",
+            "Go to Update & Security → Windows Update",
+            "Click 'Check for updates'",
+            "Download and install all available updates",
+            "Restart your computer when prompted"
+          ],
+          "detailedGuide": "Windows updates include security patches, bug fixes, and feature improvements. It's important to keep your system up to date.",
+          "warning": "This may take 30-60 minutes depending on your internet connection"
+        }
+      ]
+    },
+    {
+      "title": "Security Setup",
+      "description": "Configure essential security features",
+      "subSteps": [
+        {
+          "title": "Enable Windows Defender",
+          "description": "Activate built-in antivirus protection",
+          "basicSteps": [
+            "Open Windows Security (search in Start menu)",
+            "Click 'Virus & threat protection'",
+            "Ensure 'Real-time protection' is ON",
+            "Click 'Quick scan' to verify everything is working",
+            "Enable 'Cloud-delivered protection' and 'Automatic sample submission'"
+          ],
+          "detailedGuide": "Windows Defender is Microsoft's built-in antivirus that provides real-time protection against malware and threats.",
+          "warning": "Never disable Windows Defender unless instructed by IT"
+        },
+        {
+          "title": "Enable Firewall",
+          "description": "Activate Windows Firewall for network protection",
+          "basicSteps": [
+            "Open Windows Security",
+            "Click 'Firewall & network protection'",
+            "Ensure firewall is ON for Domain, Private, and Public networks",
+            "Click 'Allow an app through firewall' to verify settings"
+          ],
+          "detailedGuide": "The firewall blocks unauthorized network connections while allowing legitimate traffic.",
+          "warning": "Do not turn off the firewall without IT approval"
+        }
+      ]
+    },
+    {
+      "title": "Software Installation",
+      "description": "Install essential company applications",
+      "subSteps": [
+        {
+          "title": "Install Company VPN",
+          "description": "Set up secure remote access to company network",
+          "basicSteps": [
+            "Download VPN client from company portal",
+            "Run the installer as Administrator",
+            "Follow the installation wizard",
+            "Enter your company credentials when prompted",
+            "Test the connection by clicking 'Connect'"
+          ],
+          "detailedGuide": "The VPN creates an encrypted connection to the company network, allowing secure access to internal resources from anywhere.",
+          "warning": "Always use VPN when accessing company resources from home or public networks"
+        },
+        {
+          "title": "Install Microsoft Office",
+          "description": "Set up Office 365 applications",
+          "basicSteps": [
+            "Go to office.com and sign in with your company email",
+            "Click 'Install Office' → 'Office 365 apps'",
+            "Download and run the installer",
+            "Wait for installation to complete (15-20 minutes)",
+            "Open any Office app and sign in with your company account"
+          ],
+          "detailedGuide": "Microsoft Office includes Word, Excel, PowerPoint, Outlook, and Teams for productivity and collaboration.",
+          "warning": "Installation requires a stable internet connection"
+        }
+      ]
+    }
+  ]
+}

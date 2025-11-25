@@ -1,0 +1,95 @@
+{
+  "title": "MacBook Setup Guide",
+  "os": "mac",
+  "estimatedTime": "15-20 minutes",
+  "totalSteps": 6,
+  "steps": [
+    {
+      "number": 1,
+      "title": "First Boot & Account Setup",
+      "shortDescription": "Power on and configure your MacBook",
+      "content": "Welcome to your new MacBook! Let's get started with the initial setup.",
+      "bulletPoints": [
+        "Press the power button (top-right of keyboard)",
+        "Select your language and region",
+        "Connect to 'Corporate-WiFi' network",
+        "DO NOT sign in with personal Apple ID yet",
+        "Create local user account with your name",
+        "Set a strong password (12+ characters)"
+      ],
+      "image": "mac-setup.png",
+      "type": "standard"
+    },
+    {
+      "number": 2,
+      "title": "Company Portal & MDM",
+      "shortDescription": "Enroll in Mobile Device Management",
+      "content": "Install Company Portal to manage your work apps and settings.",
+      "bulletPoints": [
+        "Open Safari and visit: https://portal.company.com/mac",
+        "Download Company Portal for macOS",
+        "Open the downloaded .pkg file",
+        "Click through the installer",
+        "Open Company Portal from Applications",
+        "Sign in with your company email",
+        "Complete enrollment process"
+      ],
+      "image": "mac-enrollment.png",
+      "type": "standard"
+    },
+    {
+      "number": 3,
+      "title": "Multi-Factor Authentication",
+      "shortDescription": "Set up MFA with Microsoft Authenticator",
+      "content": "Enable MFA to secure your account.",
+      "bulletPoints": [
+        "On your phone, install Microsoft Authenticator",
+        "Visit https://aka.ms/mfasetup in Safari",
+        "Sign in with company credentials",
+        "Choose 'Mobile app' verification",
+        "Scan QR code with Authenticator",
+        "Complete verification test"
+      ],
+      "image": "mac-mfa.png",
+      "type": "standard"
+    },
+    {
+      "number": 4,
+      "title": "Microsoft 365 Apps",
+      "shortDescription": "Install Outlook, Teams, and OneDrive",
+      "content": "Install essential Microsoft applications from Company Portal.",
+      "bulletPoints": [
+        "Open Company Portal app",
+        "Go to 'Available Software'",
+        "Install: Microsoft Office Suite",
+        "Install: Microsoft Teams",
+        "Install: OneDrive",
+        "Sign in to each app with company email"
+      ],
+      "image": "mac-apps.png",
+      "type": "standard"
+    },
+    {
+      "number": 5,
+      "title": "Security & Privacy",
+      "shortDescription": "Configure security settings",
+      "content": "Enable important security features on your MacBook.",
+      "bulletPoints": [
+        "Open System Preferences > Security & Privacy",
+        "Enable FileVault encryption (if not already enabled)",
+        "Set screen lock to 5 minutes",
+        "Enable Firewall",
+        "Review app permissions"
+      ],
+      "image": "mac-security.png",
+      "type": "standard"
+    },
+    {
+      "number": 6,
+      "title": "Setup Complete!",
+      "shortDescription": "Your MacBook is ready to use",
+      "content": "Congratulations! Your MacBook is configured and ready for work.",
+      "type": "standard"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "title": "Linux (Ubuntu) Setup Guide",
+  "description": "Complete guide for setting up your Linux workstation",
+  "steps": [
+    {
+      "title": "Initial Setup",
+      "description": "Configure your Linux system for the first time",
+      "subSteps": [
+        {
+          "title": "Update System Packages",
+          "description": "Update all installed packages to latest versions",
+          "basicSteps": [
+            "Open Terminal (Ctrl + Alt + T)",
+            "Run: sudo apt update",
+            "Enter your password when prompted",
+            "Run: sudo apt upgrade -y",
+            "Wait for updates to complete",
+            "Reboot if kernel was updated"
+          ],
+          "detailedGuide": "'apt update' refreshes the package list, and 'apt upgrade' installs the latest versions of all packages.",
+          "warning": "This may take 15-30 minutes depending on your internet connection"
+        },
+        {
+          "title": "Install Essential Tools",
+          "description": "Install commonly needed development and productivity tools",
+          "basicSteps": [
+            "Open Terminal",
+            "Run: sudo apt install build-essential git curl wget vim -y",
+            "Wait for installation to complete",
+            "Verify by running: git --version",
+            "Run: sudo apt install gnome-tweaks -y for UI customization"
+          ],
+          "detailedGuide": "These tools provide core functionality for development and system management.",
+          "warning": "Requires administrator (sudo) access"
+        }
+      ]
+    },
+    {
+      "title": "Security Setup",
+      "description": "Configure essential security features",
+      "subSteps": [
+        {
+          "title": "Enable Firewall (UFW)",
+          "description": "Activate Ubuntu's Uncomplicated Firewall",
+          "basicSteps": [
+            "Open Terminal",
+            "Run: sudo ufw status",
+            "Run: sudo ufw enable",
+            "Run: sudo ufw default deny incoming",
+            "Run: sudo ufw default allow outgoing",
+            "Verify with: sudo ufw status verbose"
+          ],
+          "detailedGuide": "UFW is Ubuntu's firewall that controls incoming and outgoing network traffic.",
+          "warning": "Make sure to allow SSH if you need remote access"
+        },
+        {
+          "title": "Configure Automatic Updates",
+          "description": "Enable automatic security updates",
+          "basicSteps": [
+            "Run: sudo apt install unattended-upgrades -y",
+            "Run: sudo dpkg-reconfigure --priority=low unattended-upgrades",
+            "Select 'Yes' when prompted",
+            "Edit config: sudo nano /etc/apt/apt.conf.d/50unattended-upgrades",
+            "Verify it's running: sudo systemctl status unattended-upgrades"
+          ],
+          "detailedGuide": "Automatic updates ensure your system receives critical security patches without manual intervention.",
+          "warning": "System may reboot automatically for kernel updates"
+        }
+      ]
+    },
+    {
+      "title": "Software Installation",
+      "description": "Install essential company applications",
+      "subSteps": [
+        {
+          "title": "Install Snap Package Manager",
+          "description": "Enable Snap for easy application installation",
+          "basicSteps": [
+            "Run: sudo apt install snapd -y",
+            "Run: sudo snap install core",
+            "Verify: snap --version",
+            "Run: sudo snap refresh to update all snaps"
+          ],
+          "detailedGuide": "Snap is a universal package manager that provides the latest versions of applications.",
+          "warning": "Some apps may be larger than traditional packages"
+        },
+        {
+          "title": "Install Productivity Apps",
+          "description": "Set up common productivity tools",
+          "basicSteps": [
+            "Install VS Code: sudo snap install code --classic",
+            "Install Slack: sudo snap install slack --classic",
+            "Install Chrome: wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb && sudo dpkg -i google-chrome-stable_current_amd64.deb",
+            "Run: sudo apt --fix-broken install if needed",
+            "Launch apps from Applications menu"
+          ],
+          "detailedGuide": "These apps are commonly used for development and team collaboration.",
+          "warning": "Chrome installation requires downloading a .deb file"
+        }
+      ]
+    }
+  ]
+}

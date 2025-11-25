@@ -1,0 +1,105 @@
+{
+  "title": "macOS Setup Guide",
+  "description": "Complete guide for setting up your Mac workstation",
+  "steps": [
+    {
+      "title": "Initial Setup",
+      "description": "Configure your Mac for the first time",
+      "subSteps": [
+        {
+          "title": "Create User Account",
+          "description": "Set up your user account with administrator privileges",
+          "basicSteps": [
+            "Open System Preferences → Users & Groups",
+            "Click the lock icon and enter your password",
+            "Click the '+' button to add a new user",
+            "Select 'Administrator' as account type",
+            "Enter your name and password",
+            "Click 'Create User'"
+          ],
+          "detailedGuide": "An administrator account gives you full control over system settings and software installation.",
+          "warning": "Keep your password secure and enable FileVault encryption"
+        },
+        {
+          "title": "Install System Updates",
+          "description": "Update macOS to the latest version",
+          "basicSteps": [
+            "Click Apple menu → System Preferences → Software Update",
+            "Click 'Update Now' if updates are available",
+            "Enter your password when prompted",
+            "Wait for download and installation",
+            "Restart your Mac when prompted"
+          ],
+          "detailedGuide": "macOS updates include security patches, new features, and performance improvements.",
+          "warning": "This may take 30-60 minutes. Don't interrupt the process"
+        }
+      ]
+    },
+    {
+      "title": "Security Setup",
+      "description": "Configure essential security features",
+      "subSteps": [
+        {
+          "title": "Enable FileVault",
+          "description": "Encrypt your Mac's hard drive",
+          "basicSteps": [
+            "Open System Preferences → Security & Privacy",
+            "Click the FileVault tab",
+            "Click the lock icon and enter your password",
+            "Click 'Turn On FileVault'",
+            "Choose recovery method (iCloud or recovery key)",
+            "Restart your Mac to begin encryption"
+          ],
+          "detailedGuide": "FileVault encrypts your entire disk, protecting your data if your Mac is lost or stolen.",
+          "warning": "Encryption may take several hours. Keep your Mac plugged in"
+        },
+        {
+          "title": "Enable Firewall",
+          "description": "Activate macOS Firewall",
+          "basicSteps": [
+            "Open System Preferences → Security & Privacy",
+            "Click the Firewall tab",
+            "Click the lock to make changes",
+            "Click 'Turn On Firewall'",
+            "Click 'Firewall Options' to configure settings",
+            "Enable 'Block all incoming connections' if needed"
+          ],
+          "detailedGuide": "The firewall protects your Mac from unauthorized network access.",
+          "warning": "Some apps may require firewall exceptions"
+        }
+      ]
+    },
+    {
+      "title": "Software Installation",
+      "description": "Install essential company applications",
+      "subSteps": [
+        {
+          "title": "Install Homebrew",
+          "description": "Set up the macOS package manager",
+          "basicSteps": [
+            "Open Terminal (Cmd + Space, type 'Terminal')",
+            "Copy and paste the Homebrew install command from brew.sh",
+            "Press Enter and enter your password when prompted",
+            "Wait for installation to complete",
+            "Run 'brew --version' to verify installation"
+          ],
+          "detailedGuide": "Homebrew is a package manager that makes it easy to install command-line tools and applications.",
+          "warning": "Keep Terminal open during installation"
+        },
+        {
+          "title": "Install Microsoft Office",
+          "description": "Set up Office 365 for Mac",
+          "basicSteps": [
+            "Go to office.com and sign in with company email",
+            "Click 'Install Office' → 'Office 365 apps'",
+            "Download the installer",
+            "Open the .pkg file and follow the wizard",
+            "Sign in with your company account when prompted"
+          ],
+          "detailedGuide": "Microsoft Office for Mac includes Word, Excel, PowerPoint, Outlook, and Teams.",
+          "warning": "Requires at least 10GB of free disk space"
+        }
+      ]
+    }
+  ]
+}

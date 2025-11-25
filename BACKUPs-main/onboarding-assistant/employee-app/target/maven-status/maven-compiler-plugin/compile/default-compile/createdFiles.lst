@@ -1,0 +1,13 @@
+com/company/onboarding/ui/SubStepScreen.class
+com/company/onboarding/model/SubStep.class
+com/company/onboarding/ui/StepWizardScreen.class
+com/company/onboarding/App.class
+com/company/onboarding/model/SetupGuide.class
+com/company/onboarding/ui/NameInputScreen.class
+com/company/onboarding/ui/OSSelectionScreen.class
+com/company/onboarding/ui/BaseScreen.class
+com/company/onboarding/ui/MenuScreen.class
+com/company/onboarding/util/ContentLoader.class
+com/company/onboarding/ui/CompletionScreen.class
+com/company/onboarding/model/Step.class
+com/company/onboarding/ui/WelcomeScreen.class

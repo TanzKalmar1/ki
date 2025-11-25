@@ -1,0 +1,231 @@
+{
+  "title": "Windows Laptop Setup",
+  "os": "windows",
+  "estimatedTime": "15-20 minutes",
+  "totalSteps": 8,
+  "steps": [
+    {
+      "number": 1,
+      "title": "First Power On & Password Setup",
+      "shortDescription": "Turn on your laptop and create a secure password",
+      "content": "Welcome to your new work laptop! The first step is to power on the device and set up a secure password. Your laptop comes with a temporary password that you'll change during this process.\n\nOur company password policy ensures your data stays secure. Your new password must meet specific requirements to protect both you and company information.",
+      "bulletPoints": [
+        "Press the power button located on the top-right of your keyboard",
+        "Wait for the login screen to appear (30-60 seconds)",
+        "Enter username: [provided by IT in your welcome email]",
+        "Enter temporary password: [provided by IT]",
+        "Click 'Change Password' when prompted",
+        "Create new password: minimum 12 characters, with uppercase, lowercase, number, and symbol",
+        "Confirm your new password",
+        "Click 'Save' to complete"
+      ],
+      "image": "step1-password.png",
+      "type": "standard",
+      "links": [
+        {"text": "Password Reset Portal", "url": "https://passwordreset.company.com"},
+        {"text": "IT Support Helpdesk", "url": "https://support.company.com"},
+        {"text": "Password Policy Details", "url": "https://confluence.company.com/password-policy"}
+      ],
+      "tips": [
+        "Write down your password temporarily and store it in a secure location",
+        "Passwords expire every 90 days - you'll receive a reminder",
+        "Consider using a password manager (ask IT for approved tools)"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Network Connection",
+      "shortDescription": "Connect to the corporate WiFi network",
+      "content": "Your laptop is pre-configured with company WiFi credentials, so connecting is automatic! You won't need to enter any passwords. Just select the right network and you're connected.\n\nWe have several WiFi networks for different purposes. Here's what you need to know about each one.",
+      "bulletPoints": [
+        "Click the WiFi icon in the system tray (bottom-right corner)",
+        "Look for available networks",
+        "Select 'Corporate-WiFi' (main network for employees)",
+        "Connection establishes automatically - no password needed!",
+        "Wait for 'Connected' status (5-10 seconds)",
+        "Test connection by opening a web browser"
+      ],
+      "image": "step2-wifi.png",
+      "type": "standard",
+      "links": [
+        {"text": "Network Troubleshooting Guide", "url": "https://confluence.company.com/network-help"},
+        {"text": "WiFi Coverage Map", "url": "https://intranet.company.com/wifi-map"}
+      ],
+      "tips": [
+        "Corporate-WiFi: Main network for all work devices",
+        "Guest-WiFi: For visitors (requires access code from reception)",
+        "Secure-WiFi: For handling sensitive data (connects automatically when needed)",
+        "If connection fails, try restarting your laptop and contact IT"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Multi-Factor Authentication (MFA)",
+      "shortDescription": "Set up MFA to secure your account",
+      "content": "Multi-Factor Authentication adds an extra layer of security to your account. Even if someone knows your password, they can't access your account without your phone.\n\nYou'll use the Microsoft Authenticator app on your phone to approve login requests. This only takes a few seconds each time you log in.",
+      "bulletPoints": [
+        "On your personal phone, open the App Store (iPhone) or Play Store (Android)",
+        "Search for 'Microsoft Authenticator' and install it",
+        "On your laptop, visit https://aka.ms/mfasetup",
+        "Sign in with your company email and password",
+        "Choose 'Mobile app' when asked how you want to verify",
+        "Open Microsoft Authenticator on your phone",
+        "Tap '+' to add account, then 'Work or school account'",
+        "Scan the QR code shown on your laptop screen",
+        "Complete the test verification to confirm setup"
+      ],
+      "image": "step3-mfa.png",
+      "type": "standard",
+      "links": [
+        {"text": "MFA Troubleshooting", "url": "https://confluence.company.com/mfa-help"},
+        {"text": "Change MFA Settings", "url": "https://aka.ms/mfasetup"}
+      ],
+      "tips": [
+        "Save your backup codes in a safe place (shown during setup)",
+        "You can register multiple devices for MFA",
+        "If you lose your phone, contact IT immediately"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "VPN & Zscaler",
+      "shortDescription": "Understanding your security tools",
+      "content": "Your laptop has security tools that protect you and company data. Let's understand what they do.\n\nZscaler is already installed and working in the background - you don't need to do anything! It's a cloud-based security service that protects you from web threats and ensures safe browsing.",
+      "bulletPoints": [
+        "Zscaler runs automatically when you're online",
+        "You'll see a small Zscaler icon in your system tray (bottom-right)",
+        "It protects against malicious websites and downloads",
+        "Filters web content according to company policy",
+        "No configuration needed - it works transparently",
+        "If blocked from accessing a site you need, contact IT"
+      ],
+      "image": "step4-zscaler.png",
+      "type": "standard",
+      "links": [
+        {"text": "Zscaler FAQ", "url": "https://confluence.company.com/zscaler-faq"},
+        {"text": "Report Blocked Site", "url": "https://support.company.com/site-access"}
+      ],
+      "tips": [
+        "Zscaler protects you even when working remotely",
+        "Don't try to disable or uninstall Zscaler",
+        "Green icon = protected, Red icon = contact IT"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Microsoft 365 Applications",
+      "shortDescription": "Set up Outlook, Teams, and OneDrive",
+      "type": "submenu",
+      "content": "Now let's set up the essential Microsoft applications you'll use every day. Click on each application below to see setup instructions.",
+      "subSteps": [
+        {
+          "title": "Outlook Setup",
+          "basicSteps": [
+            "Click Start menu, search for 'Outlook', and open it",
+            "Sign in with your company email: yourname@company.com",
+            "Enter your password when prompted",
+            "Wait for your mailbox to sync (2-5 minutes)",
+            "You're ready to send and receive emails!"
+          ],
+          "detailedGuide": "Outlook is your email and calendar application.\n\n1. Opening Outlook:\n   - Click the Windows Start button (bottom-left)\n   - Type 'Outlook' in the search box\n   - Click 'Outlook' from the results\n\n2. First Sign-In:\n   - Enter your full company email: firstname.lastname@company.com\n   - Click 'Connect'\n   - Enter your password\n   - Complete MFA verification on your phone\n\n3. Initial Sync:\n   - Outlook will download your emails (this may take a few minutes)\n   - You'll see a progress bar at the bottom\n   - Once complete, all emails will appear\n\n4. Setting Up Automatic Replies (Optional):\n   - Click File > Automatic Replies\n   - Turn on automatic replies if needed (e.g., vacation)\n   - Set your message and date range\n   - Click OK\n\n5. Basic Features Overview:\n   - Mail: Read and send emails\n   - Calendar: Schedule meetings and view your schedule\n   - People: Manage your contacts\n   - Tasks: Create and track to-do items\n\nTip: Right-click on Outlook in taskbar and select 'Pin to taskbar' for quick access!",
+          "image": "outlook-setup.png",
+          "links": [
+            {"text": "Full Outlook Guide", "url": "https://confluence.company.com/outlook-guide"},
+            {"text": "Email Best Practices", "url": "https://intranet.company.com/email-policy"}
+          ]
+        },
+        {
+          "title": "Teams Setup",
+          "basicSteps": [
+            "Click Start menu, search for 'Teams', and open it",
+            "Sign in with your company email",
+            "Complete the welcome tour (optional)",
+            "Upload a profile photo (optional but recommended)",
+            "You're ready to chat and join meetings!"
+          ],
+          "detailedGuide": "Microsoft Teams is your hub for collaboration - chat, video calls, meetings, and file sharing all in one place.\n\n1. Opening Teams:\n   - Click Windows Start button\n   - Type 'Teams' and open the application\n   - Or click the Teams icon if it's in your taskbar\n\n2. First Sign-In:\n   - Enter your company email\n   - Enter your password\n   - Complete MFA verification\n   - Teams may take 30-60 seconds to load initially\n\n3. Profile Setup:\n   - Click your profile picture (top-right)\n   - Select 'Edit profile'\n   - Upload a professional photo\n   - Add your job title and department\n   - Click 'Save'\n\n4. Understanding Teams Interface:\n   - Activity: See notifications and mentions\n   - Chat: Direct messages with colleagues\n   - Teams: Join team channels for group collaboration\n   - Calendar: View and join meetings\n   - Calls: Make audio/video calls\n   - Files: Access shared documents\n\n5. Joining Your First Team:\n   - Your manager will add you to relevant teams\n   - Click 'Teams' in the left sidebar\n   - You'll see all teams you're part of\n   - Explore different channels within each team\n\n6. Status Settings:\n   - Click your profile picture\n   - Set your status: Available, Busy, Do Not Disturb, etc.\n   - Status changes automatically during meetings\n\nTip: Teams starts automatically when you log in - you'll always be reachable!",
+          "image": "teams-setup.png",
+          "links": [
+            {"text": "Teams Best Practices", "url": "https://confluence.company.com/teams-guide"},
+            {"text": "Meeting Etiquette", "url": "https://intranet.company.com/meeting-guide"}
+          ]
+        },
+        {
+          "title": "OneDrive Setup",
+          "basicSteps": [
+            "Click the OneDrive cloud icon in system tray (bottom-right)",
+            "Sign in with your company email if prompted",
+            "Choose which folders to sync (recommend: All folders)",
+            "Wait for initial sync to complete",
+            "Start saving files to OneDrive!"
+          ],
+          "detailedGuide": "OneDrive is your cloud storage solution. It automatically backs up your files and allows you to access them from anywhere.\n\n1. Locating OneDrive:\n   - Look for the blue cloud icon in your system tray (bottom-right of screen)\n   - If you don't see it, click the '^' arrow to show hidden icons\n   - Click the OneDrive cloud icon\n\n2. First Sign-In:\n   - If not already signed in, click 'Sign in'\n   - Enter your company email\n   - Enter your password and complete MFA\n\n3. Folder Selection:\n   - OneDrive will ask which folders to sync\n   - We recommend selecting 'Sync all files and folders'\n   - You can change this later if needed\n   - Click 'Next'\n\n4. Setting Up Your Desktop, Documents, and Pictures:\n   - OneDrive will ask to protect these folders\n   - Click 'Yes' to back them up automatically\n   - This means everything you save to Desktop or Documents is automatically backed up\n\n5. Understanding Sync Status:\n   - Green checkmark: File synced successfully\n   - Blue arrows: File is currently syncing\n   - Red X: Sync error (contact IT)\n   - Cloud icon: File available online only (download on-demand)\n\n6. Saving Files to OneDrive:\n   - Simply save files to your Documents, Desktop, or Pictures folders\n   - Or save directly to C:\\Users\\YourName\\OneDrive\n   - Files sync automatically within seconds\n\n⚠️ IMPORTANT: Always save work files to OneDrive!\n\nWhy? If your laptop is lost, stolen, or breaks, all your files are safe in the cloud. You can access them from any device.\n\nStorage: You have 1TB of storage space - plenty for all your work files!\n\nTip: Access your files from anywhere at https://onedrive.com",
+          "image": "onedrive-setup.png",
+          "links": [
+            {"text": "OneDrive Full Guide", "url": "https://confluence.company.com/onedrive-guide"},
+            {"text": "Data Backup Policy", "url": "https://intranet.company.com/data-policy"}
+          ],
+          "warning": "⚠️ CRITICAL: Always save work files to OneDrive to prevent data loss!"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Hardware & Privacy",
+      "shortDescription": "Understanding your laptop's privacy features",
+      "content": "Your Lenovo laptop comes with built-in privacy features. Let's make sure you know how to use them.\n\nThe webcam shutter is a physical slider that covers your camera. We've had cases where employees didn't know this existed and bought external camera covers - save your money!",
+      "bulletPoints": [
+        "Locate the webcam at the top-center of your screen",
+        "Find the small slider above or next to the webcam",
+        "Slide RIGHT to CLOSE (camera covered - privacy mode) 🔒",
+        "Slide LEFT to OPEN (camera active for video calls) 📹",
+        "Keep it closed when not in video meetings",
+        "You'll see a red indicator when camera is blocked"
+      ],
+      "image": "step6-webcam.png",
+      "type": "standard",
+      "links": [
+        {"text": "Privacy & Security Guidelines", "url": "https://intranet.company.com/privacy-policy"}
+      ],
+      "tips": [
+        "Lock your laptop when stepping away: Press Win+L",
+        "Never leave your laptop unattended in public",
+        "Report lost or stolen laptops to IT immediately",
+        "Don't share your password with anyone"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Resources & Support",
+      "shortDescription": "How to get help and find information",
+      "content": "Need help? We're here for you! Here's how to reach our IT support team and access helpful resources.",
+      "bulletPoints": [
+        "IT Help Desk Phone: +1 (555) 123-4567",
+        "IT Help Desk Email: ithelpdesk@company.com",
+        "Service Portal: https://support.company.com",
+        "Hours: Monday-Friday, 8:00 AM - 6:00 PM",
+        "Emergency Support (24/7): +1 (555) 999-9999"
+      ],
+      "image": "step7-support.png",
+      "type": "info",
+      "links": [
+        {"text": "IT Onboarding Resources (Confluence)", "url": "https://confluence.company.com/onboarding"},
+        {"text": "FAQ - Common Questions", "url": "https://confluence.company.com/faq"},
+        {"text": "Video Tutorials", "url": "https://company.com/it-videos"},
+        {"text": "IT Policies", "url": "https://intranet.company.com/it-policies"}
+      ],
+      "tips": [
+        "Bookmark the Service Portal for quick access",
+        "Check the FAQ before contacting support - your question might already be answered!",
+        "For urgent issues, call rather than email"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Setup Complete!",
+      "shortDescription": "Your laptop is ready to use",
+      "content": "Congratulations! You've completed the Windows laptop setup. Your device is now configured and ready for work.\n\nYou can always return to this guide or explore other resources using the navigation below.",
+      "type": "standard"
+    }
+  ]
+}

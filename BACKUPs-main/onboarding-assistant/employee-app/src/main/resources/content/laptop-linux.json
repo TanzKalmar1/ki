@@ -1,0 +1,78 @@
+{
+  "title": "Linux Laptop Setup Guide",
+  "os": "linux",
+  "estimatedTime": "20-25 minutes",
+  "totalSteps": 5,
+  "steps": [
+    {
+      "number": 1,
+      "title": "Initial Configuration",
+      "shortDescription": "Boot and configure your Linux workstation",
+      "content": "Your Linux laptop comes pre-installed with Ubuntu 22.04 LTS. Let's complete the initial setup.",
+      "bulletPoints": [
+        "Power on the laptop",
+        "Select language and keyboard layout",
+        "Connect to 'Corporate-WiFi'",
+        "Create user account (use company username)",
+        "Set strong password",
+        "Complete initial setup wizard"
+      ],
+      "image": "linux-setup.png",
+      "type": "standard"
+    },
+    {
+      "number": 2,
+      "title": "Network & VPN",
+      "shortDescription": "Configure network access",
+      "content": "Set up network connection and VPN access.",
+      "bulletPoints": [
+        "Open Network Manager",
+        "Connect to Corporate-WiFi (automatic configuration)",
+        "Install OpenVPN client: sudo apt install openvpn",
+        "Download VPN config from: https://vpn.company.com",
+        "Import VPN profile",
+        "Test VPN connection"
+      ],
+      "image": "linux-network.png",
+      "type": "standard"
+    },
+    {
+      "number": 3,
+      "title": "Essential Software",
+      "shortDescription": "Install required applications",
+      "content": "Install the software you'll need for work.",
+      "bulletPoints": [
+        "Open Terminal (Ctrl+Alt+T)",
+        "Update system: sudo apt update && sudo apt upgrade",
+        "Install Teams: Download from https://teams.microsoft.com/downloads",
+        "Install Chrome: Download from https://google.com/chrome",
+        "Install VS Code (if developer): Download from https://code.visualstudio.com",
+        "Configure Git with company email"
+      ],
+      "image": "linux-apps.png",
+      "type": "standard"
+    },
+    {
+      "number": 4,
+      "title": "Security Configuration",
+      "shortDescription": "Enable security features",
+      "content": "Configure security settings and encryption.",
+      "bulletPoints": [
+        "Verify full disk encryption is enabled",
+        "Enable firewall: sudo ufw enable",
+        "Set screen lock timeout to 5 minutes",
+        "Install security updates automatically",
+        "Configure SSH keys for Git"
+      ],
+      "image": "linux-security.png",
+      "type": "standard"
+    },
+    {
+      "number": 5,
+      "title": "Setup Complete!",
+      "shortDescription": "Your Linux workstation is ready",
+      "content": "Congratulations! Your Linux laptop is configured and ready for work.",
+      "type": "standard"
+    }
+  ]
+}

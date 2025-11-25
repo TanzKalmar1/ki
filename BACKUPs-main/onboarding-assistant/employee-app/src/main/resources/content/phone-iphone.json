@@ -1,0 +1,229 @@
+{
+  "title": "iPhone Setup Guide",
+  "os": "iphone",
+  "estimatedTime": "20-25 minutes",
+  "totalSteps": 7,
+  "steps": [
+    {
+      "number": 1,
+      "title": "Activate Your iPhone",
+      "shortDescription": "Turn on and activate your company iPhone",
+      "content": "Your company iPhone comes pre-configured with a corporate SIM card. Let's get it activated and ready to use!",
+      "bulletPoints": [
+        "Press and hold the side button until you see the Apple logo",
+        "Wait for the 'Hello' screen to appear (30-60 seconds)",
+        "Select your language and region",
+        "Choose 'Set Up Manually' (don't restore from backup)",
+        "Connect to WiFi: Select 'Corporate-WiFi' (connects automatically)",
+        "Wait for activation to complete (1-2 minutes)",
+        "Follow the on-screen prompts"
+      ],
+      "image": "iphone-activation.png",
+      "type": "standard",
+      "warningBox": {
+        "icon": "⚠️",
+        "title": "Important",
+        "message": "DO NOT sign in with your personal Apple ID yet!",
+        "explanation": "You'll create a work Apple ID in the next step. Using your personal Apple ID will cause configuration issues."
+      },
+      "tips": [
+        "Keep your iPhone plugged in during setup",
+        "Make sure you're connected to WiFi for faster setup",
+        "The activation process requires an internet connection"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Apple ID Setup",
+      "shortDescription": "Create your company Apple ID",
+      "content": "You'll need a company Apple ID to download work apps and use company services. This is separate from your personal Apple ID.\n\nYour company Apple ID format: yourname@company.com",
+      "bulletPoints": [
+        "On the 'Apple ID' screen, tap 'Create Apple ID'",
+        "Enter your company email: firstname.lastname@company.com",
+        "Create a strong password (different from your work password)",
+        "Set up security questions and remember the answers",
+        "Verify your email (check your Outlook inbox)",
+        "Click the verification link in the email",
+        "Return to your iPhone to complete setup"
+      ],
+      "image": "iphone-appleid.png",
+      "type": "standard",
+      "links": [
+        {"text": "Apple ID Recovery", "url": "https://iforgot.apple.com"},
+        {"text": "IT Support for Apple ID Issues", "url": "https://support.company.com/appleid"}
+      ],
+      "tips": [
+        "Store your Apple ID password in a safe place",
+        "You can have both personal and work Apple IDs on one phone",
+        "Use a unique password - don't reuse your work login password"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "iCloud Setup",
+      "shortDescription": "Configure iCloud for work",
+      "content": "iCloud keeps your work contacts, calendar, and notes synced across all your Apple devices. Let's set it up properly.",
+      "bulletPoints": [
+        "When prompted 'Set Up iCloud', tap 'Continue'",
+        "Turn ON these services: Mail, Contacts, Calendars, Notes, Reminders",
+        "Turn OFF: Photos, iCloud Backup (we use Company Portal for backup)",
+        "Tap 'Next' to continue",
+        "Review the settings and tap 'Confirm'",
+        "Wait for iCloud to sync (2-3 minutes)"
+      ],
+      "image": "iphone-icloud.png",
+      "type": "standard",
+      "privacyInfo": {
+        "companyCannotAccess": [
+          "Your personal photos",
+          "Your personal messages or calls",
+          "Your location when off the clock",
+          "Apps you install for personal use",
+          "Your personal browsing history"
+        ],
+        "companyCanManage": [
+          "Work email, contacts, and calendar only",
+          "Company apps installation and updates",
+          "Security policies (password requirements)",
+          "Company data (can be remotely wiped if phone is lost)"
+        ]
+      },
+      "tips": [
+        "Your personal data stays private",
+        "Company can only manage work-related data",
+        "If phone is lost, company can remotely wipe ONLY corporate data"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Company Portal Enrollment",
+      "shortDescription": "Enroll your iPhone in Mobile Device Management",
+      "content": "The Company Portal app manages your work apps and ensures your phone meets security requirements. This protects both you and company data.",
+      "bulletPoints": [
+        "Open the App Store (blue icon with white 'A')",
+        "Search for 'Intune Company Portal'",
+        "Tap 'GET' then 'Install'",
+        "Open Company Portal app",
+        "Tap 'Sign In' and enter your company email",
+        "Enter your password and complete MFA",
+        "Tap 'Begin' to start enrollment",
+        "Follow the prompts to install the management profile",
+        "When prompted, go to Settings > Profile Downloaded",
+        "Tap 'Install' (you may need to enter your iPhone passcode)",
+        "Tap 'Install' again to confirm",
+        "Wait for enrollment to complete (3-5 minutes)"
+      ],
+      "image": "iphone-companyportal.png",
+      "type": "standard",
+      "warningBox": {
+        "icon": "🔒",
+        "title": "Privacy Notice",
+        "message": "Company Portal only manages work data and apps",
+        "explanation": "Your personal photos, messages, and apps remain completely private. The company can only see and manage work-related content."
+      },
+      "links": [
+        {"text": "Company Portal FAQ", "url": "https://confluence.company.com/company-portal-faq"},
+        {"text": "Mobile Device Policy", "url": "https://intranet.company.com/mobile-policy"}
+      ],
+      "tips": [
+        "You'll need to set a passcode (6 digits minimum)",
+        "Passcode is required by company security policy",
+        "Touch ID/Face ID is recommended for convenience"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Multi-Factor Authentication",
+      "shortDescription": "Set up MFA for secure access",
+      "content": "Just like your laptop, your phone needs multi-factor authentication. Since you're setting this up ON your phone, we'll use a different verification method.",
+      "bulletPoints": [
+        "Open the App Store and search for 'Microsoft Authenticator'",
+        "Install Microsoft Authenticator",
+        "Open the Authenticator app",
+        "Tap '+' then 'Work or school account'",
+        "Tap 'Sign in'",
+        "Enter your company email and password",
+        "Complete the setup wizard",
+        "Enable notifications when prompted",
+        "Your account is now protected with MFA!"
+      ],
+      "image": "iphone-mfa.png",
+      "type": "standard",
+      "links": [
+        {"text": "MFA Setup Guide", "url": "https://confluence.company.com/mfa-mobile"},
+        {"text": "Change MFA Settings", "url": "https://aka.ms/mfasetup"}
+      ],
+      "tips": [
+        "Enable biometrics in Authenticator for faster approvals",
+        "Save your backup codes in a secure location",
+        "You can use this same app for your laptop MFA approvals"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Essential Apps",
+      "shortDescription": "Install required work applications",
+      "content": "Let's install the essential apps you'll need for work. All of these are available through the Company Portal.",
+      "bulletPoints": [
+        "Open the Company Portal app",
+        "Tap 'Apps' at the bottom",
+        "Install these required apps:",
+        "  • Outlook (Email & Calendar)",
+        "  • Microsoft Teams (Chat & Meetings)",
+        "  • OneDrive (File Storage)",
+        "  • Slack (Team Communication - if used by your department)",
+        "Tap 'Install' for each app",
+        "Wait for all apps to download (5-10 minutes total)",
+        "Open each app and sign in with your company email"
+      ],
+      "image": "iphone-apps.png",
+      "type": "standard",
+      "tips": [
+        "All work apps install through Company Portal, not App Store",
+        "Apps update automatically through Company Portal",
+        "Enable notifications for Outlook and Teams for important alerts"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Privacy & Settings Review",
+      "shortDescription": "Review important settings and privacy options",
+      "content": "Let's make sure your privacy settings are configured correctly and you understand what's managed.",
+      "bulletPoints": [
+        "Open Settings > Privacy & Security",
+        "Review Location Services - set apps to 'While Using' or 'Never'",
+        "Check which apps have access to Camera, Microphone, Photos",
+        "Enable Face ID/Touch ID for Company Portal and Authenticator",
+        "Set up Auto-Lock: Settings > Display & Brightness > Auto-Lock (2 minutes recommended)",
+        "Enable Find My iPhone: Settings > [Your Name] > Find My > Find My iPhone (ON)"
+      ],
+      "image": "iphone-privacy.png",
+      "type": "standard",
+      "privacyInfo": {
+        "companyCannotAccess": [
+          "Your personal photos and videos",
+          "Your text messages and phone calls",
+          "Your personal app data",
+          "Your browsing history in Safari",
+          "Your location data"
+        ],
+        "companyCanManage": [
+          "Work email and calendar",
+          "Company apps (Outlook, Teams, OneDrive)",
+          "Security requirements (passcode, encryption)",
+          "Ability to remote wipe ONLY company data if device is lost"
+        ]
+      },
+      "links": [
+        {"text": "Mobile Security Best Practices", "url": "https://intranet.company.com/mobile-security"},
+        {"text": "Lost Phone Procedure", "url": "https://support.company.com/lost-phone"}
+      ],
+      "tips": [
+        "Enable automatic iOS updates for security patches",
+        "Use a strong passcode (6+ digits)",
+        "If you lose your phone, report it to IT immediately",
+        "Keep work and personal apps organized in separate folders"
+      ]
+    }
+  ]
+}
